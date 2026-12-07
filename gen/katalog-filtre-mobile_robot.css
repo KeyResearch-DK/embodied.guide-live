@@ -1,0 +1,505 @@
+/* Filtrene. Genereret af tools/skabelon/katalog.mjs - én regel pr. vaerdi. */
+@supports selector(:has(*)){
+/* Klassevisningen (L175). */
+.styr:not(:has(.f-klasse:target)):has(#type-humanoid:checked) .facet--type .rk:not([data-klasse="humanoid"]),
+.styr:has(#type-humanoid:target) .facet--type .rk:not([data-klasse="humanoid"]){display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-quadruped:checked) .facet--type .rk:not([data-klasse="quadruped"]),
+.styr:has(#type-quadruped:target) .facet--type .rk:not([data-klasse="quadruped"]){display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-quadruped:checked) .facet--type,
+.styr:has(#type-quadruped:target) .facet--type{display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-ai_model:checked) .facet--type .rk:not([data-klasse="ai_model"]),
+.styr:has(#type-ai_model:target) .facet--type .rk:not([data-klasse="ai_model"]){display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-ai_model:checked) .facet--type,
+.styr:has(#type-ai_model:target) .facet--type{display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-stationary_arm:checked) .facet--type .rk:not([data-klasse="stationary_arm"]),
+.styr:has(#type-stationary_arm:target) .facet--type .rk:not([data-klasse="stationary_arm"]){display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-stationary_arm:checked) .facet--type,
+.styr:has(#type-stationary_arm:target) .facet--type{display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-robot_hand:checked) .facet--type .rk:not([data-klasse="robot_hand"]),
+.styr:has(#type-robot_hand:target) .facet--type .rk:not([data-klasse="robot_hand"]){display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-robot_hand:checked) .facet--type,
+.styr:has(#type-robot_hand:target) .facet--type{display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-mobile_robot:checked) .facet--type .rk:not([data-klasse="mobile_robot"]),
+.styr:has(#type-mobile_robot:target) .facet--type .rk:not([data-klasse="mobile_robot"]){display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-mobile_robot:checked) .facet--type,
+.styr:has(#type-mobile_robot:target) .facet--type{display:none}
+.styr:not(:has(.f-klasse:target)):has(#type-data_capture:checked) .facet--type .rk:not([data-klasse="data_capture"]),
+.styr:has(#type-data_capture:target) .facet--type .rk:not([data-klasse="data_capture"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-humanoid:checked) [data-klassevis]:not([data-klassevis="humanoid"]),
+body:has(#type-humanoid:target) [data-klassevis]:not([data-klassevis="humanoid"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-quadruped:checked) [data-klassevis]:not([data-klassevis="quadruped"]),
+body:has(#type-quadruped:target) [data-klassevis]:not([data-klassevis="quadruped"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-ai_model:checked) [data-klassevis]:not([data-klassevis="ai_model"]),
+body:has(#type-ai_model:target) [data-klassevis]:not([data-klassevis="ai_model"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-stationary_arm:checked) [data-klassevis]:not([data-klassevis="stationary_arm"]),
+body:has(#type-stationary_arm:target) [data-klassevis]:not([data-klassevis="stationary_arm"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-robot_hand:checked) [data-klassevis]:not([data-klassevis="robot_hand"]),
+body:has(#type-robot_hand:target) [data-klassevis]:not([data-klassevis="robot_hand"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-mobile_robot:checked) [data-klassevis]:not([data-klassevis="mobile_robot"]),
+body:has(#type-mobile_robot:target) [data-klassevis]:not([data-klassevis="mobile_robot"]){display:none}
+body:not(:has(.f-klasse:target)):has(#type-data_capture:checked) [data-klassevis]:not([data-klassevis="data_capture"]),
+body:has(#type-data_capture:target) [data-klassevis]:not([data-klassevis="data_capture"]){display:none}
+body:has(.f-klasse:target) .daek__nav a[data-klasse][aria-current]{color:var(--blaek2)}
+body:has(.f-klasse:target) .daek__nav a[data-klasse][aria-current]::after{background:transparent}
+body:has(#type-humanoid:target) .daek__nav a[data-klasse="humanoid"]{color:var(--blaek)}
+body:has(#type-humanoid:target) .daek__nav a[data-klasse="humanoid"]::after{background:var(--accent)}
+body:has(#type-quadruped:target) .daek__nav a[data-klasse="quadruped"]{color:var(--blaek)}
+body:has(#type-quadruped:target) .daek__nav a[data-klasse="quadruped"]::after{background:var(--accent)}
+body:has(#type-ai_model:target) .daek__nav a[data-klasse="ai_model"]{color:var(--blaek)}
+body:has(#type-ai_model:target) .daek__nav a[data-klasse="ai_model"]::after{background:var(--accent)}
+body:has(#type-stationary_arm:target) .daek__nav a[data-klasse="stationary_arm"]{color:var(--blaek)}
+body:has(#type-stationary_arm:target) .daek__nav a[data-klasse="stationary_arm"]::after{background:var(--accent)}
+body:has(#type-robot_hand:target) .daek__nav a[data-klasse="robot_hand"]{color:var(--blaek)}
+body:has(#type-robot_hand:target) .daek__nav a[data-klasse="robot_hand"]::after{background:var(--accent)}
+body:has(#type-mobile_robot:target) .daek__nav a[data-klasse="mobile_robot"]{color:var(--blaek)}
+body:has(#type-mobile_robot:target) .daek__nav a[data-klasse="mobile_robot"]::after{background:var(--accent)}
+body:has(#type-data_capture:target) .daek__nav a[data-klasse="data_capture"]{color:var(--blaek)}
+body:has(#type-data_capture:target) .daek__nav a[data-klasse="data_capture"]::after{background:var(--accent)}
+
+/* Strimlens valgte chips: katalog.js saetter data-valgt (L392). */
+.styr [data-valg][data-valgt],
+.styr .valg--skala:not([hidden]){display:inline-flex}
+
+/* Sorteringen (L56 punkt 3). */
+.styr[data-sort="nyeste"] .kort{order:var(--on)}
+.styr:is([data-sort="nyeste"],[data-sort="nyeste-v"]) .sorter__nu{display:none}
+.styr[data-sort="nyeste"] .sorter__nu--nyeste{display:inline}
+.styr[data-sort="nyeste-v"] .kort{order:var(--on2)}
+.styr[data-sort="nyeste-v"] .sorter__nu--nyeste-v{display:inline}
+.styr[data-sort="alfa"] .kort{order:var(--oa)}
+.styr:is([data-sort="alfa"],[data-sort="alfa-v"]) .sorter__nu{display:none}
+.styr[data-sort="alfa"] .sorter__nu--alfa{display:inline}
+.styr[data-sort="dato"] .kort{order:var(--od)}
+.styr:is([data-sort="dato"],[data-sort="dato-v"]) .sorter__nu{display:none}
+.styr[data-sort="dato"] .sorter__nu--dato{display:inline}
+.styr[data-sort="dato-v"] .kort{order:var(--od2)}
+.styr[data-sort="dato-v"] .sorter__nu--dato-v{display:inline}
+.styr:is([data-sort="dato"],[data-sort="dato-v"]) .kort__savn--dato{display:block}
+.styr:is([data-sort="dato"],[data-sort="dato-v"]) .kort__vaerdi--dato{display:flex}
+.styr[data-sort="pris"] .kort{order:var(--op)}
+.styr:is([data-sort="pris"],[data-sort="pris-v"]) .sorter__nu{display:none}
+.styr[data-sort="pris"] .sorter__nu--pris{display:inline}
+.styr[data-sort="pris-v"] .kort{order:var(--op2)}
+.styr[data-sort="pris-v"] .sorter__nu--pris-v{display:inline}
+.styr:is([data-sort="pris"],[data-sort="pris-v"]) .kort__savn--pris{display:block}
+.styr:is([data-sort="pris"],[data-sort="pris-v"]) .kort__vaerdi--pris{display:flex}
+.styr[data-sort="vaegt"] .kort{order:var(--ov)}
+.styr:is([data-sort="vaegt"],[data-sort="vaegt-v"]) .sorter__nu{display:none}
+.styr[data-sort="vaegt"] .sorter__nu--vaegt{display:inline}
+.styr[data-sort="vaegt-v"] .kort{order:var(--ov2)}
+.styr[data-sort="vaegt-v"] .sorter__nu--vaegt-v{display:inline}
+.styr:is([data-sort="vaegt"],[data-sort="vaegt-v"]) .kort__savn--vaegt{display:block}
+.styr:is([data-sort="vaegt"],[data-sort="vaegt-v"]) .kort__vaerdi--vaegt{display:flex}
+.styr[data-sort="nyttelast"] .kort{order:var(--ol)}
+.styr:is([data-sort="nyttelast"],[data-sort="nyttelast-v"]) .sorter__nu{display:none}
+.styr[data-sort="nyttelast"] .sorter__nu--nyttelast{display:inline}
+.styr[data-sort="nyttelast-v"] .kort{order:var(--ol2)}
+.styr[data-sort="nyttelast-v"] .sorter__nu--nyttelast-v{display:inline}
+.styr:is([data-sort="nyttelast"],[data-sort="nyttelast-v"]) .kort__savn--nyttelast{display:block}
+.styr:is([data-sort="nyttelast"],[data-sort="nyttelast-v"]) .kort__vaerdi--nyttelast{display:flex}
+.styr[data-sort="hastighed"] .kort{order:var(--oh)}
+.styr:is([data-sort="hastighed"],[data-sort="hastighed-v"]) .sorter__nu{display:none}
+.styr[data-sort="hastighed"] .sorter__nu--hastighed{display:inline}
+.styr[data-sort="hastighed-v"] .kort{order:var(--oh2)}
+.styr[data-sort="hastighed-v"] .sorter__nu--hastighed-v{display:inline}
+.styr:is([data-sort="hastighed"],[data-sort="hastighed-v"]) .kort__savn--hastighed{display:block}
+.styr:is([data-sort="hastighed"],[data-sort="hastighed-v"]) .kort__vaerdi--hastighed{display:flex}
+.styr[data-sort="raekkevidde"] .kort{order:var(--o-raekkevidde)}
+.styr:is([data-sort="raekkevidde"],[data-sort="raekkevidde-v"]) .sorter__nu{display:none}
+.styr[data-sort="raekkevidde"] .sorter__nu--raekkevidde{display:inline}
+.styr[data-sort="raekkevidde-v"] .kort{order:var(--o-raekkevidde-v)}
+.styr[data-sort="raekkevidde-v"] .sorter__nu--raekkevidde-v{display:inline}
+.styr:is([data-sort="raekkevidde"],[data-sort="raekkevidde-v"]) .kort__savn--raekkevidde{display:block}
+.styr:is([data-sort="raekkevidde"],[data-sort="raekkevidde-v"]) .kort__vaerdi--raekkevidde{display:flex}
+.styr[data-sort="loefteevne"] .kort{order:var(--o-loefteevne)}
+.styr:is([data-sort="loefteevne"],[data-sort="loefteevne-v"]) .sorter__nu{display:none}
+.styr[data-sort="loefteevne"] .sorter__nu--loefteevne{display:inline}
+.styr[data-sort="loefteevne-v"] .kort{order:var(--o-loefteevne-v)}
+.styr[data-sort="loefteevne-v"] .sorter__nu--loefteevne-v{display:inline}
+.styr:is([data-sort="loefteevne"],[data-sort="loefteevne-v"]) .kort__savn--loefteevne{display:block}
+.styr:is([data-sort="loefteevne"],[data-sort="loefteevne-v"]) .kort__vaerdi--loefteevne{display:flex}
+.styr[data-sort="fingerspidskraft"] .kort{order:var(--o-fingerspidskraft)}
+.styr:is([data-sort="fingerspidskraft"],[data-sort="fingerspidskraft-v"]) .sorter__nu{display:none}
+.styr[data-sort="fingerspidskraft"] .sorter__nu--fingerspidskraft{display:inline}
+.styr[data-sort="fingerspidskraft-v"] .kort{order:var(--o-fingerspidskraft-v)}
+.styr[data-sort="fingerspidskraft-v"] .sorter__nu--fingerspidskraft-v{display:inline}
+.styr:is([data-sort="fingerspidskraft"],[data-sort="fingerspidskraft-v"]) .kort__savn--fingerspidskraft{display:block}
+.styr:is([data-sort="fingerspidskraft"],[data-sort="fingerspidskraft-v"]) .kort__vaerdi--fingerspidskraft{display:flex}
+.styr[data-sort="producent"] .kort{order:var(--or)}
+.styr:is([data-sort="producent"],[data-sort="producent-v"]) .sorter__nu{display:none}
+.styr[data-sort="producent"] .sorter__nu--producent{display:inline}
+.styr[data-sort="producent-v"] .kort{order:var(--or2)}
+.styr[data-sort="producent-v"] .sorter__nu--producent-v{display:inline}
+}
+@supports selector(:has(*)){
+/* Klassevisningens kortskjul (L175). */
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-humanoid:checked) .kort:not([data-klasse="humanoid"]),
+.styr:not([data-levende]):has(#type-humanoid:target) .kort:not([data-klasse="humanoid"]){display:none}
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-quadruped:checked) .kort:not([data-klasse="quadruped"]),
+.styr:not([data-levende]):has(#type-quadruped:target) .kort:not([data-klasse="quadruped"]){display:none}
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-ai_model:checked) .kort:not([data-klasse="ai_model"]),
+.styr:not([data-levende]):has(#type-ai_model:target) .kort:not([data-klasse="ai_model"]){display:none}
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-stationary_arm:checked) .kort:not([data-klasse="stationary_arm"]),
+.styr:not([data-levende]):has(#type-stationary_arm:target) .kort:not([data-klasse="stationary_arm"]){display:none}
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-robot_hand:checked) .kort:not([data-klasse="robot_hand"]),
+.styr:not([data-levende]):has(#type-robot_hand:target) .kort:not([data-klasse="robot_hand"]){display:none}
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-mobile_robot:checked) .kort:not([data-klasse="mobile_robot"]),
+.styr:not([data-levende]):has(#type-mobile_robot:target) .kort:not([data-klasse="mobile_robot"]){display:none}
+.styr:not([data-levende]):not(:has(.f-klasse:target)):has(#type-data_capture:checked) .kort:not([data-klasse="data_capture"]),
+.styr:not([data-levende]):has(#type-data_capture:target) .kort:not([data-klasse="data_capture"]){display:none}
+
+.styr:not([data-levende]):has(.f-type:is(:checked,:target)) .kort[data-type]:not(:is(.styr:has(#f-type-quadruped:is(:checked,:target)) [data-type~="quadruped"],.styr:has(#f-type-humanoid:is(:checked,:target)) [data-type~="humanoid"],.styr:has(#f-type-humanoid_wheeled:is(:checked,:target)) [data-type~="humanoid_wheeled"],.styr:has(#f-type-stationary_arm:is(:checked,:target)) [data-type~="stationary_arm"],.styr:has(#f-type-robot_hand:is(:checked,:target)) [data-type~="robot_hand"],.styr:has(#f-type-mobile_manipulator:is(:checked,:target)) [data-type~="mobile_manipulator"],.styr:has(#f-type-data_glove:is(:checked,:target)) [data-type~="data_glove"],.styr:has(#f-type-umi_gripper:is(:checked,:target)) [data-type~="umi_gripper"],.styr:has(#f-type-mocap_suit:is(:checked,:target)) [data-type~="mocap_suit"],.styr:has(#f-type-teleop_exoskeleton:is(:checked,:target)) [data-type~="teleop_exoskeleton"],.styr:has(#f-type-egocentric_rig:is(:checked,:target)) [data-type~="egocentric_rig"])){display:none}
+.styr:not([data-levende]):has(.f-anv:is(:checked,:target)) .kort[data-anv]:not(:is(.styr:has(#f-anv-industri:is(:checked,:target)) [data-anv~="industri"],.styr:has(#f-anv-forskning_udvikling:is(:checked,:target)) [data-anv~="forskning_udvikling"],.styr:has(#f-anv-logistik:is(:checked,:target)) [data-anv~="logistik"],.styr:has(#f-anv-inspektion:is(:checked,:target)) [data-anv~="inspektion"],.styr:has(#f-anv-forbruger_uddannelse:is(:checked,:target)) [data-anv~="forbruger_uddannelse"],.styr:has(#f-anv-forsvar_beredskab:is(:checked,:target)) [data-anv~="forsvar_beredskab"],.styr:has(#f-anv-sikkerhed_overvaagning:is(:checked,:target)) [data-anv~="sikkerhed_overvaagning"],.styr:has(#f-anv-underholdning:is(:checked,:target)) [data-anv~="underholdning"],.styr:has(#f-anv-ikke_oplyst:is(:checked,:target)) [data-anv~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-vaegt:is(:checked,:target)) .kort[data-vaegt]:not(:is(.styr:has(#f-vaegt-under_20:is(:checked,:target)) [data-vaegt~="under_20"],.styr:has(#f-vaegt-20_40:is(:checked,:target)) [data-vaegt~="20_40"],.styr:has(#f-vaegt-over_40:is(:checked,:target)) [data-vaegt~="over_40"],.styr:has(#f-vaegt-ikke_oplyst:is(:checked,:target)) [data-vaegt~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-ip:is(:checked,:target)) .kort[data-ip]:not(:is(.styr:has(#f-ip-ip67:is(:checked,:target)) [data-ip~="IP67"],.styr:has(#f-ip-ip54:is(:checked,:target)) [data-ip~="IP54"],.styr:has(#f-ip-ip65:is(:checked,:target)) [data-ip~="IP65"],.styr:has(#f-ip-ip66:is(:checked,:target)) [data-ip~="IP66"],.styr:has(#f-ip-ip50:is(:checked,:target)) [data-ip~="IP50"],.styr:has(#f-ip-ip40:is(:checked,:target)) [data-ip~="IP40"],.styr:has(#f-ip-ip42:is(:checked,:target)) [data-ip~="IP42"],.styr:has(#f-ip-ip68:is(:checked,:target)) [data-ip~="IP68"],.styr:has(#f-ip-ip20:is(:checked,:target)) [data-ip~="IP20"],.styr:has(#f-ip-ip32:is(:checked,:target)) [data-ip~="IP32"],.styr:has(#f-ip-ip56:is(:checked,:target)) [data-ip~="IP56"],.styr:has(#f-ip-ipx4:is(:checked,:target)) [data-ip~="IPX4"],.styr:has(#f-ip-ip22:is(:checked,:target)) [data-ip~="IP22"],.styr:has(#f-ip-ip30:is(:checked,:target)) [data-ip~="IP30"],.styr:has(#f-ip-ip33:is(:checked,:target)) [data-ip~="IP33"],.styr:has(#f-ip-ip53:is(:checked,:target)) [data-ip~="IP53"],.styr:has(#f-ip-ipx5:is(:checked,:target)) [data-ip~="IPX5"],.styr:has(#f-ip-nej:is(:checked,:target)) [data-ip~="nej"],.styr:has(#f-ip-ikke_oplyst:is(:checked,:target)) [data-ip~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-status:is(:checked,:target)) .kort[data-status]:not(:is(.styr:has(#f-status-demonstrator:is(:checked,:target)) [data-status~="demonstrator"],.styr:has(#f-status-i_produktion:is(:checked,:target)) [data-status~="i_produktion"],.styr:has(#f-status-udgaaet:is(:checked,:target)) [data-status~="udgaaet"])){display:none}
+.styr:not([data-levende]):has(.f-land:is(:checked,:target)) .kort[data-land]:not(:is(.styr:has(#f-land-kina:is(:checked,:target)) [data-land~="Kina"],.styr:has(#f-land-usa:is(:checked,:target)) [data-land~="USA"],.styr:has(#f-land-sydkorea:is(:checked,:target)) [data-land~="Sydkorea"],.styr:has(#f-land-japan:is(:checked,:target)) [data-land~="Japan"],.styr:has(#f-land-tyskland:is(:checked,:target)) [data-land~="Tyskland"],.styr:has(#f-land-indien:is(:checked,:target)) [data-land~="Indien"],.styr:has(#f-land-italien:is(:checked,:target)) [data-land~="Italien"],.styr:has(#f-land-schweiz:is(:checked,:target)) [data-land~="Schweiz"],.styr:has(#f-land-taiwan:is(:checked,:target)) [data-land~="Taiwan"],.styr:has(#f-land-sverige:is(:checked,:target)) [data-land~="Sverige"],.styr:has(#f-land-danmark:is(:checked,:target)) [data-land~="Danmark"],.styr:has(#f-land-oestrig:is(:checked,:target)) [data-land~="Oestrig"],.styr:has(#f-land-spanien:is(:checked,:target)) [data-land~="Spanien"],.styr:has(#f-land-nederlandene:is(:checked,:target)) [data-land~="Nederlandene"],.styr:has(#f-land-frankrig:is(:checked,:target)) [data-land~="Frankrig"],.styr:has(#f-land-canada:is(:checked,:target)) [data-land~="Canada"],.styr:has(#f-land-polen:is(:checked,:target)) [data-land~="Polen"],.styr:has(#f-land-singapore:is(:checked,:target)) [data-land~="Singapore"],.styr:has(#f-land-storbritannien:is(:checked,:target)) [data-land~="Storbritannien"],.styr:has(#f-land-rusland:is(:checked,:target)) [data-land~="Rusland"],.styr:has(#f-land-tyrkiet:is(:checked,:target)) [data-land~="Tyrkiet"],.styr:has(#f-land-australien:is(:checked,:target)) [data-land~="Australien"],.styr:has(#f-land-graekenland:is(:checked,:target)) [data-land~="Graekenland"],.styr:has(#f-land-portugal:is(:checked,:target)) [data-land~="Portugal"],.styr:has(#f-land-vietnam:is(:checked,:target)) [data-land~="Vietnam"],.styr:has(#f-land-israel:is(:checked,:target)) [data-land~="Israel"],.styr:has(#f-land-tjekkiet:is(:checked,:target)) [data-land~="Tjekkiet"],.styr:has(#f-land-ungarn:is(:checked,:target)) [data-land~="Ungarn"])){display:none}
+.styr:not([data-levende]):has(.f-ce:is(:checked,:target)) .kort[data-ce]:not(:is(.styr:has(#f-ce-ce:is(:checked,:target)) [data-ce~="ce"],.styr:has(#f-ce-fcc:is(:checked,:target)) [data-ce~="fcc"],.styr:has(#f-ce-ul:is(:checked,:target)) [data-ce~="ul"],.styr:has(#f-ce-ccc:is(:checked,:target)) [data-ce~="ccc"],.styr:has(#f-ce-ikke_oplyst:is(:checked,:target)) [data-ce~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-foto:is(:checked,:target)) .kort[data-foto]:not(:is(.styr:has(#f-foto-har:is(:checked,:target)) [data-foto~="har"])){display:none}
+.styr:not([data-levende]):has(.f-nyttelast:is(:checked,:target)) .kort[data-nyttelast]:not(:is(.styr:has(#f-nyttelast-5:is(:checked,:target)) [data-nyttelast~="5"],.styr:has(#f-nyttelast-10:is(:checked,:target)) [data-nyttelast~="10"],.styr:has(#f-nyttelast-20:is(:checked,:target)) [data-nyttelast~="20"],.styr:has(#f-nyttelast-50:is(:checked,:target)) [data-nyttelast~="50"],.styr:has(#f-nyttelast-ikke_oplyst:is(:checked,:target)) [data-nyttelast~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-aar:is(:checked,:target)) .kort[data-aar]:not(:is(.styr:has(#f-aar-2020:is(:checked,:target)) [data-aar~="2020"],.styr:has(#f-aar-2023:is(:checked,:target)) [data-aar~="2023"],.styr:has(#f-aar-2025:is(:checked,:target)) [data-aar~="2025"],.styr:has(#f-aar-ikke_oplyst:is(:checked,:target)) [data-aar~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-pris:is(:checked,:target)) .kort[data-pris]:not(:is(.styr:has(#f-pris-5000:is(:checked,:target)) [data-pris~="5000"],.styr:has(#f-pris-15000:is(:checked,:target)) [data-pris~="15000"],.styr:has(#f-pris-60000:is(:checked,:target)) [data-pris~="60000"],.styr:has(#f-pris-ikke_oplyst:is(:checked,:target)) [data-pris~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-nyttelast_arm:is(:checked,:target)) .kort[data-nyttelast_arm]:not(:is(.styr:has(#f-nyttelast_arm-5:is(:checked,:target)) [data-nyttelast_arm~="5"],.styr:has(#f-nyttelast_arm-10:is(:checked,:target)) [data-nyttelast_arm~="10"],.styr:has(#f-nyttelast_arm-15:is(:checked,:target)) [data-nyttelast_arm~="15"],.styr:has(#f-nyttelast_arm-ikke_oplyst:is(:checked,:target)) [data-nyttelast_arm~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-raekkevidde:is(:checked,:target)) .kort[data-raekkevidde]:not(:is(.styr:has(#f-raekkevidde-800:is(:checked,:target)) [data-raekkevidde~="800"],.styr:has(#f-raekkevidde-1000:is(:checked,:target)) [data-raekkevidde~="1000"],.styr:has(#f-raekkevidde-1500:is(:checked,:target)) [data-raekkevidde~="1500"],.styr:has(#f-raekkevidde-ikke_oplyst:is(:checked,:target)) [data-raekkevidde~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-fingre:is(:checked,:target)) .kort[data-fingre]:not(:is(.styr:has(#f-fingre-3:is(:checked,:target)) [data-fingre~="3"],.styr:has(#f-fingre-4:is(:checked,:target)) [data-fingre~="4"],.styr:has(#f-fingre-5:is(:checked,:target)) [data-fingre~="5"],.styr:has(#f-fingre-ikke_oplyst:is(:checked,:target)) [data-fingre~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-taktile_sensorer:is(:checked,:target)) .kort[data-taktile_sensorer]:not(:is(.styr:has(#f-taktile_sensorer-ja:is(:checked,:target)) [data-taktile_sensorer~="ja"],.styr:has(#f-taktile_sensorer-nej:is(:checked,:target)) [data-taktile_sensorer~="nej"],.styr:has(#f-taktile_sensorer-ikke_oplyst:is(:checked,:target)) [data-taktile_sensorer~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-fingerspidskraft:is(:checked,:target)) .kort[data-fingerspidskraft]:not(:is(.styr:has(#f-fingerspidskraft-10:is(:checked,:target)) [data-fingerspidskraft~="10"],.styr:has(#f-fingerspidskraft-20:is(:checked,:target)) [data-fingerspidskraft~="20"],.styr:has(#f-fingerspidskraft-30:is(:checked,:target)) [data-fingerspidskraft~="30"],.styr:has(#f-fingerspidskraft-ikke_oplyst:is(:checked,:target)) [data-fingerspidskraft~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-loefteevne:is(:checked,:target)) .kort[data-loefteevne]:not(:is(.styr:has(#f-loefteevne-5:is(:checked,:target)) [data-loefteevne~="5"],.styr:has(#f-loefteevne-10:is(:checked,:target)) [data-loefteevne~="10"],.styr:has(#f-loefteevne-15:is(:checked,:target)) [data-loefteevne~="15"],.styr:has(#f-loefteevne-ikke_oplyst:is(:checked,:target)) [data-loefteevne~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-nyttelast_arm:is(:checked,:target)) .kort[data-nyttelast_arm]:not(:is(.styr:has(#f-nyttelast_arm-5:is(:checked,:target)) [data-nyttelast_arm~="5"],.styr:has(#f-nyttelast_arm-10:is(:checked,:target)) [data-nyttelast_arm~="10"],.styr:has(#f-nyttelast_arm-15:is(:checked,:target)) [data-nyttelast_arm~="15"],.styr:has(#f-nyttelast_arm-ikke_oplyst:is(:checked,:target)) [data-nyttelast_arm~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-raekkevidde:is(:checked,:target)) .kort[data-raekkevidde]:not(:is(.styr:has(#f-raekkevidde-500:is(:checked,:target)) [data-raekkevidde~="500"],.styr:has(#f-raekkevidde-1000:is(:checked,:target)) [data-raekkevidde~="1000"],.styr:has(#f-raekkevidde-1500:is(:checked,:target)) [data-raekkevidde~="1500"],.styr:has(#f-raekkevidde-ikke_oplyst:is(:checked,:target)) [data-raekkevidde~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-haptisk_feedback:is(:checked,:target)) .kort[data-haptisk_feedback]:not(:is(.styr:has(#f-haptisk_feedback-ja:is(:checked,:target)) [data-haptisk_feedback~="ja"],.styr:has(#f-haptisk_feedback-ikke_oplyst:is(:checked,:target)) [data-haptisk_feedback~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-samplingsfrekvens:is(:checked,:target)) .kort[data-samplingsfrekvens]:not(:is(.styr:has(#f-samplingsfrekvens-100:is(:checked,:target)) [data-samplingsfrekvens~="100"],.styr:has(#f-samplingsfrekvens-200:is(:checked,:target)) [data-samplingsfrekvens~="200"],.styr:has(#f-samplingsfrekvens-500:is(:checked,:target)) [data-samplingsfrekvens~="500"],.styr:has(#f-samplingsfrekvens-1000:is(:checked,:target)) [data-samplingsfrekvens~="1000"],.styr:has(#f-samplingsfrekvens-ikke_oplyst:is(:checked,:target)) [data-samplingsfrekvens~="ikke_oplyst"])){display:none}
+.styr:not([data-levende]):has(.f-latens:is(:checked,:target)) .kort[data-latens]:not(:is(.styr:has(#f-latens-10:is(:checked,:target)) [data-latens~="10"],.styr:has(#f-latens-20:is(:checked,:target)) [data-latens~="20"],.styr:has(#f-latens-50:is(:checked,:target)) [data-latens~="50"],.styr:has(#f-latens-ikke_oplyst:is(:checked,:target)) [data-latens~="ikke_oplyst"])){display:none}
+
+/* Sorteringen uden JavaScript. */
+.styr:not([data-levende]):has(#sort-nyeste:checked) .kort{order:var(--on)}
+.styr:not([data-levende]):has(#sort-nyeste:checked,#sort-nyeste-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-nyeste:checked) .sorter__nu--nyeste{display:inline}
+.styr:not([data-levende]):has(#sort-nyeste-v:checked) .kort{order:var(--on2)}
+.styr:not([data-levende]):has(#sort-nyeste-v:checked) .sorter__nu--nyeste-v{display:inline}
+.styr:not([data-levende]):has(#sort-alfa:checked) .kort{order:var(--oa)}
+.styr:not([data-levende]):has(#sort-alfa:checked,#sort-alfa-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-alfa:checked) .sorter__nu--alfa{display:inline}
+.styr:not([data-levende]):has(#sort-dato:checked) .kort{order:var(--od)}
+.styr:not([data-levende]):has(#sort-dato:checked,#sort-dato-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-dato:checked) .sorter__nu--dato{display:inline}
+.styr:not([data-levende]):has(#sort-dato-v:checked) .kort{order:var(--od2)}
+.styr:not([data-levende]):has(#sort-dato-v:checked) .sorter__nu--dato-v{display:inline}
+.styr:not([data-levende]):has(#sort-dato:checked,#sort-dato-v:checked) .kort__savn--dato{display:block}
+.styr:not([data-levende]):has(#sort-dato:checked,#sort-dato-v:checked) .kort__vaerdi--dato{display:flex}
+.styr:not([data-levende]):has(#sort-pris:checked) .kort{order:var(--op)}
+.styr:not([data-levende]):has(#sort-pris:checked,#sort-pris-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-pris:checked) .sorter__nu--pris{display:inline}
+.styr:not([data-levende]):has(#sort-pris-v:checked) .kort{order:var(--op2)}
+.styr:not([data-levende]):has(#sort-pris-v:checked) .sorter__nu--pris-v{display:inline}
+.styr:not([data-levende]):has(#sort-pris:checked,#sort-pris-v:checked) .kort__savn--pris{display:block}
+.styr:not([data-levende]):has(#sort-pris:checked,#sort-pris-v:checked) .kort__vaerdi--pris{display:flex}
+.styr:not([data-levende]):has(#sort-vaegt:checked) .kort{order:var(--ov)}
+.styr:not([data-levende]):has(#sort-vaegt:checked,#sort-vaegt-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-vaegt:checked) .sorter__nu--vaegt{display:inline}
+.styr:not([data-levende]):has(#sort-vaegt-v:checked) .kort{order:var(--ov2)}
+.styr:not([data-levende]):has(#sort-vaegt-v:checked) .sorter__nu--vaegt-v{display:inline}
+.styr:not([data-levende]):has(#sort-vaegt:checked,#sort-vaegt-v:checked) .kort__savn--vaegt{display:block}
+.styr:not([data-levende]):has(#sort-vaegt:checked,#sort-vaegt-v:checked) .kort__vaerdi--vaegt{display:flex}
+.styr:not([data-levende]):has(#sort-nyttelast:checked) .kort{order:var(--ol)}
+.styr:not([data-levende]):has(#sort-nyttelast:checked,#sort-nyttelast-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-nyttelast:checked) .sorter__nu--nyttelast{display:inline}
+.styr:not([data-levende]):has(#sort-nyttelast-v:checked) .kort{order:var(--ol2)}
+.styr:not([data-levende]):has(#sort-nyttelast-v:checked) .sorter__nu--nyttelast-v{display:inline}
+.styr:not([data-levende]):has(#sort-nyttelast:checked,#sort-nyttelast-v:checked) .kort__savn--nyttelast{display:block}
+.styr:not([data-levende]):has(#sort-nyttelast:checked,#sort-nyttelast-v:checked) .kort__vaerdi--nyttelast{display:flex}
+.styr:not([data-levende]):has(#sort-hastighed:checked) .kort{order:var(--oh)}
+.styr:not([data-levende]):has(#sort-hastighed:checked,#sort-hastighed-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-hastighed:checked) .sorter__nu--hastighed{display:inline}
+.styr:not([data-levende]):has(#sort-hastighed-v:checked) .kort{order:var(--oh2)}
+.styr:not([data-levende]):has(#sort-hastighed-v:checked) .sorter__nu--hastighed-v{display:inline}
+.styr:not([data-levende]):has(#sort-hastighed:checked,#sort-hastighed-v:checked) .kort__savn--hastighed{display:block}
+.styr:not([data-levende]):has(#sort-hastighed:checked,#sort-hastighed-v:checked) .kort__vaerdi--hastighed{display:flex}
+.styr:not([data-levende]):has(#sort-raekkevidde:checked) .kort{order:var(--o-raekkevidde)}
+.styr:not([data-levende]):has(#sort-raekkevidde:checked,#sort-raekkevidde-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-raekkevidde:checked) .sorter__nu--raekkevidde{display:inline}
+.styr:not([data-levende]):has(#sort-raekkevidde-v:checked) .kort{order:var(--o-raekkevidde-v)}
+.styr:not([data-levende]):has(#sort-raekkevidde-v:checked) .sorter__nu--raekkevidde-v{display:inline}
+.styr:not([data-levende]):has(#sort-raekkevidde:checked,#sort-raekkevidde-v:checked) .kort__savn--raekkevidde{display:block}
+.styr:not([data-levende]):has(#sort-raekkevidde:checked,#sort-raekkevidde-v:checked) .kort__vaerdi--raekkevidde{display:flex}
+.styr:not([data-levende]):has(#sort-loefteevne:checked) .kort{order:var(--o-loefteevne)}
+.styr:not([data-levende]):has(#sort-loefteevne:checked,#sort-loefteevne-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-loefteevne:checked) .sorter__nu--loefteevne{display:inline}
+.styr:not([data-levende]):has(#sort-loefteevne-v:checked) .kort{order:var(--o-loefteevne-v)}
+.styr:not([data-levende]):has(#sort-loefteevne-v:checked) .sorter__nu--loefteevne-v{display:inline}
+.styr:not([data-levende]):has(#sort-loefteevne:checked,#sort-loefteevne-v:checked) .kort__savn--loefteevne{display:block}
+.styr:not([data-levende]):has(#sort-loefteevne:checked,#sort-loefteevne-v:checked) .kort__vaerdi--loefteevne{display:flex}
+.styr:not([data-levende]):has(#sort-fingerspidskraft:checked) .kort{order:var(--o-fingerspidskraft)}
+.styr:not([data-levende]):has(#sort-fingerspidskraft:checked,#sort-fingerspidskraft-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-fingerspidskraft:checked) .sorter__nu--fingerspidskraft{display:inline}
+.styr:not([data-levende]):has(#sort-fingerspidskraft-v:checked) .kort{order:var(--o-fingerspidskraft-v)}
+.styr:not([data-levende]):has(#sort-fingerspidskraft-v:checked) .sorter__nu--fingerspidskraft-v{display:inline}
+.styr:not([data-levende]):has(#sort-fingerspidskraft:checked,#sort-fingerspidskraft-v:checked) .kort__savn--fingerspidskraft{display:block}
+.styr:not([data-levende]):has(#sort-fingerspidskraft:checked,#sort-fingerspidskraft-v:checked) .kort__vaerdi--fingerspidskraft{display:flex}
+.styr:not([data-levende]):has(#sort-producent:checked) .kort{order:var(--or)}
+.styr:not([data-levende]):has(#sort-producent:checked,#sort-producent-v:checked) .sorter__nu{display:none}
+.styr:not([data-levende]):has(#sort-producent:checked) .sorter__nu--producent{display:inline}
+.styr:not([data-levende]):has(#sort-producent-v:checked) .kort{order:var(--or2)}
+.styr:not([data-levende]):has(#sort-producent-v:checked) .sorter__nu--producent-v{display:inline}
+
+/* Strimlens valgte chips uden JavaScript. */
+.styr:not([data-levende]):has(#f-type-quadruped:is(:checked,:target)) [data-valg="f-type-quadruped"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-humanoid:is(:checked,:target)) [data-valg="f-type-humanoid"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-humanoid_wheeled:is(:checked,:target)) [data-valg="f-type-humanoid_wheeled"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-stationary_arm:is(:checked,:target)) [data-valg="f-type-stationary_arm"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-robot_hand:is(:checked,:target)) [data-valg="f-type-robot_hand"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-mobile_manipulator:is(:checked,:target)) [data-valg="f-type-mobile_manipulator"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-data_glove:is(:checked,:target)) [data-valg="f-type-data_glove"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-umi_gripper:is(:checked,:target)) [data-valg="f-type-umi_gripper"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-mocap_suit:is(:checked,:target)) [data-valg="f-type-mocap_suit"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-teleop_exoskeleton:is(:checked,:target)) [data-valg="f-type-teleop_exoskeleton"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-type-egocentric_rig:is(:checked,:target)) [data-valg="f-type-egocentric_rig"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-industri:is(:checked,:target)) [data-valg="f-anv-industri"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-forskning_udvikling:is(:checked,:target)) [data-valg="f-anv-forskning_udvikling"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-logistik:is(:checked,:target)) [data-valg="f-anv-logistik"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-inspektion:is(:checked,:target)) [data-valg="f-anv-inspektion"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-forbruger_uddannelse:is(:checked,:target)) [data-valg="f-anv-forbruger_uddannelse"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-forsvar_beredskab:is(:checked,:target)) [data-valg="f-anv-forsvar_beredskab"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-sikkerhed_overvaagning:is(:checked,:target)) [data-valg="f-anv-sikkerhed_overvaagning"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-underholdning:is(:checked,:target)) [data-valg="f-anv-underholdning"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-anv-ikke_oplyst:is(:checked,:target)) [data-valg="f-anv-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-vaegt-under_20:is(:checked,:target)) [data-valg="f-vaegt-under_20"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-vaegt-20_40:is(:checked,:target)) [data-valg="f-vaegt-20_40"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-vaegt-over_40:is(:checked,:target)) [data-valg="f-vaegt-over_40"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-vaegt-ikke_oplyst:is(:checked,:target)) [data-valg="f-vaegt-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip67:is(:checked,:target)) [data-valg="f-ip-ip67"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip54:is(:checked,:target)) [data-valg="f-ip-ip54"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip65:is(:checked,:target)) [data-valg="f-ip-ip65"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip66:is(:checked,:target)) [data-valg="f-ip-ip66"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip50:is(:checked,:target)) [data-valg="f-ip-ip50"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip40:is(:checked,:target)) [data-valg="f-ip-ip40"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip42:is(:checked,:target)) [data-valg="f-ip-ip42"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip68:is(:checked,:target)) [data-valg="f-ip-ip68"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip20:is(:checked,:target)) [data-valg="f-ip-ip20"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip32:is(:checked,:target)) [data-valg="f-ip-ip32"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip56:is(:checked,:target)) [data-valg="f-ip-ip56"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ipx4:is(:checked,:target)) [data-valg="f-ip-ipx4"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip22:is(:checked,:target)) [data-valg="f-ip-ip22"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip30:is(:checked,:target)) [data-valg="f-ip-ip30"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip33:is(:checked,:target)) [data-valg="f-ip-ip33"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ip53:is(:checked,:target)) [data-valg="f-ip-ip53"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ipx5:is(:checked,:target)) [data-valg="f-ip-ipx5"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-nej:is(:checked,:target)) [data-valg="f-ip-nej"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ip-ikke_oplyst:is(:checked,:target)) [data-valg="f-ip-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-status-demonstrator:is(:checked,:target)) [data-valg="f-status-demonstrator"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-status-i_produktion:is(:checked,:target)) [data-valg="f-status-i_produktion"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-status-udgaaet:is(:checked,:target)) [data-valg="f-status-udgaaet"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-kina:is(:checked,:target)) [data-valg="f-land-kina"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-usa:is(:checked,:target)) [data-valg="f-land-usa"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-sydkorea:is(:checked,:target)) [data-valg="f-land-sydkorea"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-japan:is(:checked,:target)) [data-valg="f-land-japan"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-tyskland:is(:checked,:target)) [data-valg="f-land-tyskland"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-indien:is(:checked,:target)) [data-valg="f-land-indien"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-italien:is(:checked,:target)) [data-valg="f-land-italien"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-schweiz:is(:checked,:target)) [data-valg="f-land-schweiz"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-taiwan:is(:checked,:target)) [data-valg="f-land-taiwan"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-sverige:is(:checked,:target)) [data-valg="f-land-sverige"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-danmark:is(:checked,:target)) [data-valg="f-land-danmark"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-oestrig:is(:checked,:target)) [data-valg="f-land-oestrig"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-spanien:is(:checked,:target)) [data-valg="f-land-spanien"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-nederlandene:is(:checked,:target)) [data-valg="f-land-nederlandene"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-frankrig:is(:checked,:target)) [data-valg="f-land-frankrig"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-canada:is(:checked,:target)) [data-valg="f-land-canada"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-polen:is(:checked,:target)) [data-valg="f-land-polen"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-singapore:is(:checked,:target)) [data-valg="f-land-singapore"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-storbritannien:is(:checked,:target)) [data-valg="f-land-storbritannien"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-rusland:is(:checked,:target)) [data-valg="f-land-rusland"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-tyrkiet:is(:checked,:target)) [data-valg="f-land-tyrkiet"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-australien:is(:checked,:target)) [data-valg="f-land-australien"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-graekenland:is(:checked,:target)) [data-valg="f-land-graekenland"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-portugal:is(:checked,:target)) [data-valg="f-land-portugal"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-vietnam:is(:checked,:target)) [data-valg="f-land-vietnam"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-israel:is(:checked,:target)) [data-valg="f-land-israel"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-tjekkiet:is(:checked,:target)) [data-valg="f-land-tjekkiet"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-land-ungarn:is(:checked,:target)) [data-valg="f-land-ungarn"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ce-ce:is(:checked,:target)) [data-valg="f-ce-ce"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ce-fcc:is(:checked,:target)) [data-valg="f-ce-fcc"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ce-ul:is(:checked,:target)) [data-valg="f-ce-ul"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-ce-ccc:is(:checked,:target)) [data-valg="f-ce-ccc"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-foto-har:is(:checked,:target)) [data-valg="f-foto-har"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast-5:is(:checked,:target)) [data-valg="f-nyttelast-5"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast-10:is(:checked,:target)) [data-valg="f-nyttelast-10"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast-20:is(:checked,:target)) [data-valg="f-nyttelast-20"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast-50:is(:checked,:target)) [data-valg="f-nyttelast-50"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast-ikke_oplyst:is(:checked,:target)) [data-valg="f-nyttelast-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-aar-2020:is(:checked,:target)) [data-valg="f-aar-2020"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-aar-2023:is(:checked,:target)) [data-valg="f-aar-2023"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-aar-2025:is(:checked,:target)) [data-valg="f-aar-2025"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-aar-ikke_oplyst:is(:checked,:target)) [data-valg="f-aar-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-pris-5000:is(:checked,:target)) [data-valg="f-pris-5000"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-pris-15000:is(:checked,:target)) [data-valg="f-pris-15000"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-pris-60000:is(:checked,:target)) [data-valg="f-pris-60000"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-pris-ikke_oplyst:is(:checked,:target)) [data-valg="f-pris-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-5:is(:checked,:target)) [data-valg="f-nyttelast_arm-5"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-10:is(:checked,:target)) [data-valg="f-nyttelast_arm-10"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-15:is(:checked,:target)) [data-valg="f-nyttelast_arm-15"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-ikke_oplyst:is(:checked,:target)) [data-valg="f-nyttelast_arm-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-800:is(:checked,:target)) [data-valg="f-raekkevidde-800"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-1000:is(:checked,:target)) [data-valg="f-raekkevidde-1000"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-1500:is(:checked,:target)) [data-valg="f-raekkevidde-1500"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-ikke_oplyst:is(:checked,:target)) [data-valg="f-raekkevidde-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingre-3:is(:checked,:target)) [data-valg="f-fingre-3"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingre-4:is(:checked,:target)) [data-valg="f-fingre-4"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingre-5:is(:checked,:target)) [data-valg="f-fingre-5"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingre-ikke_oplyst:is(:checked,:target)) [data-valg="f-fingre-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-taktile_sensorer-ja:is(:checked,:target)) [data-valg="f-taktile_sensorer-ja"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-taktile_sensorer-nej:is(:checked,:target)) [data-valg="f-taktile_sensorer-nej"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-taktile_sensorer-ikke_oplyst:is(:checked,:target)) [data-valg="f-taktile_sensorer-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingerspidskraft-10:is(:checked,:target)) [data-valg="f-fingerspidskraft-10"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingerspidskraft-20:is(:checked,:target)) [data-valg="f-fingerspidskraft-20"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingerspidskraft-30:is(:checked,:target)) [data-valg="f-fingerspidskraft-30"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-fingerspidskraft-ikke_oplyst:is(:checked,:target)) [data-valg="f-fingerspidskraft-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-loefteevne-5:is(:checked,:target)) [data-valg="f-loefteevne-5"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-loefteevne-10:is(:checked,:target)) [data-valg="f-loefteevne-10"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-loefteevne-15:is(:checked,:target)) [data-valg="f-loefteevne-15"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-loefteevne-ikke_oplyst:is(:checked,:target)) [data-valg="f-loefteevne-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-5:is(:checked,:target)) [data-valg="f-nyttelast_arm-5"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-10:is(:checked,:target)) [data-valg="f-nyttelast_arm-10"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-15:is(:checked,:target)) [data-valg="f-nyttelast_arm-15"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-nyttelast_arm-ikke_oplyst:is(:checked,:target)) [data-valg="f-nyttelast_arm-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-500:is(:checked,:target)) [data-valg="f-raekkevidde-500"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-1000:is(:checked,:target)) [data-valg="f-raekkevidde-1000"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-1500:is(:checked,:target)) [data-valg="f-raekkevidde-1500"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-raekkevidde-ikke_oplyst:is(:checked,:target)) [data-valg="f-raekkevidde-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-haptisk_feedback-ja:is(:checked,:target)) [data-valg="f-haptisk_feedback-ja"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-haptisk_feedback-ikke_oplyst:is(:checked,:target)) [data-valg="f-haptisk_feedback-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-samplingsfrekvens-100:is(:checked,:target)) [data-valg="f-samplingsfrekvens-100"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-samplingsfrekvens-200:is(:checked,:target)) [data-valg="f-samplingsfrekvens-200"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-samplingsfrekvens-500:is(:checked,:target)) [data-valg="f-samplingsfrekvens-500"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-samplingsfrekvens-1000:is(:checked,:target)) [data-valg="f-samplingsfrekvens-1000"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-samplingsfrekvens-ikke_oplyst:is(:checked,:target)) [data-valg="f-samplingsfrekvens-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-latens-10:is(:checked,:target)) [data-valg="f-latens-10"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-latens-20:is(:checked,:target)) [data-valg="f-latens-20"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-latens-50:is(:checked,:target)) [data-valg="f-latens-50"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-latens-ikke_oplyst:is(:checked,:target)) [data-valg="f-latens-ikke_oplyst"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-eg-trapper:checked) [data-valg="f-eg-trapper"],
+.styr:not([data-levende]):has(#f-eg-trapper:target) [data-valg="f-eg-trapper"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-eg-baerer:checked) [data-valg="f-eg-baerer"],
+.styr:not([data-levende]):has(#f-eg-baerer:target) [data-valg="f-eg-baerer"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-eg-frost:checked) [data-valg="f-eg-frost"],
+.styr:not([data-levende]):has(#f-eg-frost:target) [data-valg="f-eg-frost"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-eg-lader:checked) [data-valg="f-eg-lader"],
+.styr:not([data-levende]):has(#f-eg-lader:target) [data-valg="f-eg-lader"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-eg-hotswap:checked) [data-valg="f-eg-hotswap"],
+.styr:not([data-levende]):has(#f-eg-hotswap:target) [data-valg="f-eg-hotswap"]{display:inline-flex}
+.styr:not([data-levende]):has(#f-eg-ikke_oplyst:checked) [data-valg="f-eg-ikke_oplyst"],
+.styr:not([data-levende]):has(#f-eg-ikke_oplyst:target) [data-valg="f-eg-ikke_oplyst"]{display:inline-flex}
+
+/* Facetgruppernes "mindst ét valgt"-maerke (punkt 4). */
+html:not(.js) .styr:not([data-levende]):has(.f-type:checked) [data-facetgruppe="type"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-type:target) [data-facetgruppe="type"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-anv:checked) [data-facetgruppe="anv"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-anv:target) [data-facetgruppe="anv"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-vaegt:checked) [data-facetgruppe="vaegt"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-vaegt:target) [data-facetgruppe="vaegt"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-ip:checked) [data-facetgruppe="ip"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-ip:target) [data-facetgruppe="ip"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-status:checked) [data-facetgruppe="status"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-status:target) [data-facetgruppe="status"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-land:checked) [data-facetgruppe="land"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-land:target) [data-facetgruppe="land"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-ce:checked) [data-facetgruppe="ce"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-ce:target) [data-facetgruppe="ce"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-foto:checked) [data-facetgruppe="foto"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-foto:target) [data-facetgruppe="foto"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast:checked) [data-facetgruppe="nyttelast"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast:target) [data-facetgruppe="nyttelast"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-aar:checked) [data-facetgruppe="aar"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-aar:target) [data-facetgruppe="aar"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-pris:checked) [data-facetgruppe="pris"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-pris:target) [data-facetgruppe="pris"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:checked) [data-facetgruppe="nyttelast_arm"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:target) [data-facetgruppe="nyttelast_arm"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:checked) [data-facetgruppe="raekkevidde"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:target) [data-facetgruppe="raekkevidde"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-fingre:checked) [data-facetgruppe="fingre"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-fingre:target) [data-facetgruppe="fingre"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-taktile_sensorer:checked) [data-facetgruppe="taktile_sensorer"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-taktile_sensorer:target) [data-facetgruppe="taktile_sensorer"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-fingerspidskraft:checked) [data-facetgruppe="fingerspidskraft"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-fingerspidskraft:target) [data-facetgruppe="fingerspidskraft"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-loefteevne:checked) [data-facetgruppe="loefteevne"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-loefteevne:target) [data-facetgruppe="loefteevne"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:checked) [data-facetgruppe="nyttelast_arm"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:target) [data-facetgruppe="nyttelast_arm"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:checked) [data-facetgruppe="raekkevidde"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:target) [data-facetgruppe="raekkevidde"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-haptisk_feedback:checked) [data-facetgruppe="haptisk_feedback"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-haptisk_feedback:target) [data-facetgruppe="haptisk_feedback"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-samplingsfrekvens:checked) [data-facetgruppe="samplingsfrekvens"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-samplingsfrekvens:target) [data-facetgruppe="samplingsfrekvens"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-latens:checked) [data-facetgruppe="latens"] [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.f-latens:target) [data-facetgruppe="latens"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-eg:checked) [data-facetgruppe="eg"] [data-facet-aktiv]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.facetter__flere .rk__felt:checked) [data-flere] > .facet__navn > [data-facet-aktiv],
+html:not(.js) .styr:not([data-levende]):has(.facetter__flere .rk__felt:target) [data-flere] > .facet__navn > [data-facet-aktiv]{display:inline}
+
+/* Egenskabschippene (OG, ikke ELLER - se filhovedet). */
+.styr:not([data-levende]):has(#f-eg-trapper:checked) .kort[data-eg]:not([data-eg~="trapper"]),
+.styr:not([data-levende]):has(#f-eg-trapper:target) .kort[data-eg]:not([data-eg~="trapper"]){display:none}
+.styr:not([data-levende]):has(#f-eg-baerer:checked) .kort[data-eg]:not([data-eg~="baerer"]),
+.styr:not([data-levende]):has(#f-eg-baerer:target) .kort[data-eg]:not([data-eg~="baerer"]){display:none}
+.styr:not([data-levende]):has(#f-eg-frost:checked) .kort[data-eg]:not([data-eg~="frost"]),
+.styr:not([data-levende]):has(#f-eg-frost:target) .kort[data-eg]:not([data-eg~="frost"]){display:none}
+.styr:not([data-levende]):has(#f-eg-lader:checked) .kort[data-eg]:not([data-eg~="lader"]),
+.styr:not([data-levende]):has(#f-eg-lader:target) .kort[data-eg]:not([data-eg~="lader"]){display:none}
+.styr:not([data-levende]):has(#f-eg-hotswap:checked) .kort[data-eg]:not([data-eg~="hotswap"]),
+.styr:not([data-levende]):has(#f-eg-hotswap:target) .kort[data-eg]:not([data-eg~="hotswap"]){display:none}
+.styr:not([data-levende]):has(#f-eg-ikke_oplyst:checked) .kort[data-eg]:not([data-eg~="ikke_oplyst"]),
+.styr:not([data-levende]):has(#f-eg-ikke_oplyst:target) .kort[data-eg]:not([data-eg~="ikke_oplyst"]){display:none}
+
+/* Taellernes omfangsmaerker, naar der er filtreret UDEN JavaScript. */
+html:not(.js) .styr:not([data-levende]):has(.f-type:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-anv:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-vaegt:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-ip:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-status:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-land:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-ce:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-foto:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-aar:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-pris:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-fingre:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-taktile_sensorer:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-fingerspidskraft:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-loefteevne:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-haptisk_feedback:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-samplingsfrekvens:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-latens:is(:checked,:target)) [data-omfang],
+html:not(.js) .styr:not([data-levende]):has(.f-eg:is(:checked,:target)) [data-omfang]{display:inline}
+html:not(.js) .styr:not([data-levende]):has(.f-type:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-anv:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-vaegt:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-ip:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-status:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-land:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-ce:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-foto:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-aar:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-pris:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-fingre:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-taktile_sensorer:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-fingerspidskraft:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-loefteevne:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-nyttelast_arm:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-raekkevidde:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-haptisk_feedback:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-samplingsfrekvens:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-latens:is(:checked,:target)) [data-omfang-note],
+html:not(.js) .styr:not([data-levende]):has(.f-eg:is(:checked,:target)) [data-omfang-note]{display:block}
+}
+.styr:not([data-levende]):has(#f-ce-ikke_oplyst:checked) [data-valg="f-ce-ikke_oplyst"],
+.styr:not([data-levende]):has(#f-ce-ikke_oplyst:target) [data-valg="f-ce-ikke_oplyst"]{display:inline-flex}
